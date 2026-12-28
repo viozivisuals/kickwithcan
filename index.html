@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kick with Can Academy – Dein Spiel. Dein Fokus. Dein Erfolg.</title>
+<meta name="description" content="Kick with Can Academy in Wörrstadt: Privattraining, Vereinstraining, Leistungsdiagnostik, Spielanalyse, Förderpläne und Camps für junge Fußballer.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="canonical" href="https://kickwithcan.de/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kickwithcan.de/">
+<meta property="og:title" content="Kick with Can Academy – Dein Spiel. Dein Fokus. Dein Erfolg.">
+<meta property="og:description" content="Privattraining, Vereinstraining, Leistungsdiagnostik, Spielanalyse, Förderpläne und Camps in Wörrstadt.">
+<meta property="og:image" content="https://kickwithcan.de/img/og-kickwithcan.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url('fonts/poppins-latin-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/poppins-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/poppins-latin-500-normal.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/poppins-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/poppins-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/poppins-latin-800-normal.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/poppins-latin-900-normal.woff2') format('woff2');}
+:root{
+  --bk:#0b0b0b; --wh:#ffffff; --g1:#f4f4f2; --g2:#e6e6e3; --g3:#9a9a96; --g4:#5c5c59;
+  --pad:clamp(1.25rem,5vw,5rem); --max:1320px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--wh);color:var(--bk);-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,video{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad);}
+.up{text-transform:uppercase;}
+
+/* ---------- Typo ---------- */
+.eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;display:flex;align-items:center;gap:.9rem;}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor;}
+.h2{font-weight:800;text-transform:uppercase;font-size:clamp(2.2rem,5.4vw,4.6rem);line-height:.98;letter-spacing:-.01em;margin-top:1.1rem;}
+.h2 .out{-webkit-text-stroke:1.5px var(--bk);color:transparent;}
+.dark .h2 .out,.next .h2 .out{-webkit-text-stroke-color:var(--wh);}
+.lead{font-size:clamp(1rem,1.25vw,1.12rem);line-height:1.75;color:var(--g4);}
+.bar{display:inline-block;background:var(--wh);color:var(--bk);padding:.02em .22em;line-height:1.02;}
+.bar.bk{background:var(--bk);color:var(--wh);}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.8rem;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:1.05rem 1.7rem;border:1.5px solid var(--bk);background:var(--bk);color:var(--wh);transition:.25s;cursor:pointer;font-family:inherit;}
+.btn:hover{background:var(--wh);color:var(--bk);}
+.btn .ar{transition:transform .25s;}
+.btn:hover .ar{transform:translateX(4px);}
+.btn.ghost{background:transparent;color:var(--bk);}
+.btn.ghost:hover{background:var(--bk);color:var(--wh);}
+.btn.inv{background:var(--wh);color:var(--bk);border-color:var(--wh);}
+.btn.inv:hover{background:transparent;color:var(--wh);}
+.btn.inv-ghost{background:transparent;color:var(--wh);border-color:rgba(255,255,255,.6);}
+.btn.inv-ghost:hover{background:var(--wh);color:var(--bk);border-color:var(--wh);}
+
+/* ---------- Nav ---------- */
+#nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .3s,box-shadow .3s,padding .3s;padding:1.4rem 0;}
+#nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+#nav .logo img{height:34px;width:auto;}
+#nav .logo .lb{display:none;}
+#nav.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--g2);padding:.9rem 0;}
+#nav.solid .logo .lw{display:none;} #nav.solid .logo .lb{display:block;}
+.nav-ul{list-style:none;display:flex;align-items:center;gap:2.2rem;}
+.nav-ul a{font-size:.74rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--wh);position:relative;}
+.nav-ul a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;height:1.5px;width:0;background:currentColor;transition:width .25s;}
+.nav-ul a:not(.btn):hover::after{width:100%;}
+#nav.solid .nav-ul a:not(.btn){color:var(--bk);}
+.nav-ul .btn{padding:.8rem 1.2rem;}
+#nav:not(.solid) .nav-ul .btn{background:var(--wh);color:var(--bk);border-color:var(--wh);}
+.hbg{display:none;background:none;border:0;width:34px;height:24px;position:relative;cursor:pointer;}
+.hbg span{position:absolute;left:0;right:0;height:2px;background:var(--wh);transition:.3s;}
+.hbg span:nth-child(1){top:2px}.hbg span:nth-child(2){top:11px}.hbg span:nth-child(3){top:20px}
+#nav.solid .hbg span{background:var(--bk);}
+.hbg.open span:nth-child(1){top:11px;transform:rotate(45deg)}.hbg.open span:nth-child(2){opacity:0}.hbg.open span:nth-child(3){top:11px;transform:rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+#hero{position:relative;min-height:100svh;background:var(--bk);color:var(--wh);display:flex;align-items:flex-end;overflow:hidden;}
+.hero-img{position:absolute;top:0;right:0;bottom:0;width:48%;}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bk) 0%,rgba(11,11,11,.55) 22%,rgba(11,11,11,0) 55%),linear-gradient(0deg,rgba(11,11,11,.6) 0%,rgba(11,11,11,0) 30%);}
+#hero::after{content:"";position:absolute;inset:0 0 auto 0;height:160px;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0));pointer-events:none;}
+.hero-in{position:relative;z-index:2;width:100%;padding-bottom:clamp(3rem,8vh,6rem);padding-top:8rem;}
+.hero-grid{display:block;}
+.hero-grid>div{max-width:min(840px,64%);}
+.hero-h1 .bar{white-space:nowrap;}
+.hero-eye{color:rgba(255,255,255,.85);}
+.hero-h1{font-weight:900;text-transform:uppercase;font-size:clamp(2.6rem,6.6vw,6.4rem);line-height:.92;letter-spacing:-.02em;margin:1.4rem 0 1.8rem;}
+.hero-h1 span{display:block;}
+.hero-h1 .bar{margin-top:.12em;}
+.hero-sub{max-width:520px;font-size:clamp(.98rem,1.2vw,1.1rem);line-height:1.7;color:rgba(255,255,255,.82);}
+.hero-btns{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem;}
+.phone{width:clamp(180px,17vw,250px);aspect-ratio:9/16;border:1.5px solid rgba(255,255,255,.7);padding:6px;position:relative;}
+.phone video{width:100%;height:100%;object-fit:cover;background:#1a1a1a;}
+.phone .tag{position:absolute;left:-1px;top:-1px;transform:translateY(-100%);background:var(--wh);color:var(--bk);font-size:.6rem;font-weight:700;letter-spacing:.25em;padding:.35rem .6rem;text-transform:uppercase;}
+.scroll-hint{position:absolute;right:var(--pad);bottom:1.4rem;z-index:2;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.6);writing-mode:vertical-rl;display:flex;align-items:center;gap:.8rem;}
+.scroll-hint::after{content:"";width:1px;height:46px;background:rgba(255,255,255,.5);}
+
+/* ---------- Ticker ---------- */
+.ticker{background:var(--bk);color:var(--wh);overflow:hidden;border-top:1px solid #222;}
+.ticker-track{display:flex;width:max-content;animation:tick 38s linear infinite;}
+.ticker span{font-weight:800;text-transform:uppercase;font-size:clamp(1.1rem,2vw,1.6rem);letter-spacing:.04em;padding:1.1rem 0;white-space:nowrap;display:flex;align-items:center;}
+.ticker span::after{content:"";width:8px;height:8px;background:var(--wh);margin:0 2.2rem;transform:rotate(45deg);}
+.ticker span:nth-child(even){-webkit-text-stroke:1px var(--wh);color:transparent;}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- Stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--g2);}
+.stat{padding:clamp(2rem,4vw,3.4rem) var(--pad);border-right:1px solid var(--g2);}
+.stat:last-child{border-right:0;}
+.stat-n{font-weight:900;font-size:clamp(2.6rem,5vw,4.4rem);line-height:1;letter-spacing:-.03em;}
+.stat-l{margin-top:.7rem;font-size:.7rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--g4);}
+
+/* ---------- Sections ---------- */
+.sec{padding:clamp(5rem,11vw,9rem) 0;}
+.sec.dark{background:var(--bk);color:var(--wh);}
+.sec.dark .lead{color:rgba(255,255,255,.7);}
+.sec.grey{background:var(--g1);}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2.5rem,5vw,4rem);}
+.sec-head .lead{max-width:430px;}
+
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2.5rem,6vw,6rem);}
+.intro-grid .lead+.lead{margin-top:1.1rem;}
+.intro-grid .btn{margin-top:2.2rem;}
+.focus-list{border-top:1.5px solid var(--bk);}
+.focus{display:grid;grid-template-columns:3.2rem 1fr;gap:1rem;padding:1.5rem 0;border-bottom:1px solid var(--g2);}
+.focus .n{font-weight:800;font-size:.85rem;letter-spacing:.1em;}
+.focus strong{display:block;font-weight:700;text-transform:uppercase;font-size:.95rem;letter-spacing:.04em;}
+.focus p{margin-top:.4rem;font-size:.92rem;line-height:1.6;color:var(--g4);}
+
+/* Pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.6rem,1.2vw,1rem);margin-top:clamp(4rem,8vw,6rem);}
+.pillar{position:relative;aspect-ratio:4/5;overflow:hidden;background:#1a1a1a;color:var(--wh);}
+.pillar img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:grayscale(.35);}
+.pillar:hover img{transform:scale(1.06);filter:grayscale(0);}
+.pillar::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.85) 100%);}
+.pillar .pb{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(1.2rem,2vw,1.8rem);}
+.pillar .pn{position:absolute;top:1.2rem;left:1.2rem;z-index:2;font-size:.7rem;font-weight:700;letter-spacing:.2em;background:var(--wh);color:var(--bk);padding:.35rem .55rem;}
+.pillar .pt{font-weight:800;text-transform:uppercase;font-size:clamp(1.05rem,1.6vw,1.35rem);line-height:1.15;}
+.pillar .pd{margin-top:.45rem;font-size:.86rem;color:rgba(255,255,255,.8);}
+.p-cta{aspect-ratio:4/5;background:var(--bk);color:var(--wh);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(1.5rem,2.5vw,2.4rem);}
+.p-cta .big{font-weight:800;text-transform:uppercase;font-size:clamp(1.6rem,2.6vw,2.4rem);line-height:1.02;}
+.p-cta .btns{display:flex;flex-direction:column;gap:.7rem;align-items:flex-start;}
+
+/* Leistungen */
+.l-list{border-top:1.5px solid var(--wh);}
+.l-row{display:grid;grid-template-columns:5rem 1.1fr 1.4fr 230px;gap:clamp(1rem,3vw,3rem);align-items:center;padding:clamp(1.6rem,3vw,2.4rem) 0;border-bottom:1px solid rgba(255,255,255,.16);transition:background .3s;}
+.l-row .ln{font-weight:800;font-size:clamp(1.4rem,2.4vw,2rem);-webkit-text-stroke:1px var(--wh);color:transparent;}
+.l-row .lt small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:.5rem;}
+.l-row h3{font-weight:800;text-transform:uppercase;font-size:clamp(1.5rem,2.8vw,2.4rem);line-height:1;}
+.l-row ul{list-style:none;display:grid;gap:.45rem;}
+.l-row li{font-size:.9rem;color:rgba(255,255,255,.75);padding-left:1.2rem;position:relative;line-height:1.5;}
+.l-row li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:1.5px;background:var(--wh);}
+.l-row .li{aspect-ratio:4/5;overflow:hidden;background:#1a1a1a;}
+.l-row .li img{width:100%;height:100%;object-fit:cover;filter:grayscale(.85);transition:filter .5s,transform .8s;}
+.l-row:hover .li img{filter:grayscale(0);transform:scale(1.04);}
+.l-row.camp .li{background:var(--wh);color:var(--bk);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:1.4rem;gap:1rem;}
+.l-row.camp .li strong{font-weight:800;text-transform:uppercase;font-size:1rem;line-height:1.2;}
+.camp-p{font-size:.92rem;color:rgba(255,255,255,.75);line-height:1.65;}
+
+/* Testimonials */
+.t-grid{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:clamp(.8rem,1.5vw,1.2rem);align-items:stretch;}
+.t-card{border:1.5px solid var(--bk);padding:clamp(1.6rem,2.5vw,2.4rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem;background:var(--wh);}
+.t-card.feat{background:var(--bk);color:var(--wh);}
+.t-q{font-weight:900;font-size:4.2rem;line-height:.6;height:1.6rem;}
+.t-txt{font-size:clamp(.95rem,1.1vw,1.05rem);line-height:1.7;}
+.t-author{font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding-top:1.2rem;border-top:1px solid currentColor;}
+
+/* Next step (Erfolge) */
+.next{position:relative;padding:clamp(5rem,12vw,10rem) 0;color:var(--wh);overflow:hidden;background:var(--bk);}
+.next::before{content:"KICK WITH CAN";position:absolute;right:-2vw;bottom:-3vw;font-weight:900;font-size:17vw;line-height:.8;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12);white-space:nowrap;pointer-events:none;}
+.next .wrap{position:relative;z-index:2;width:100%;}
+.next .box{max-width:760px;}
+.next .h2{font-size:clamp(2.4rem,6vw,5.4rem);}
+.next p{margin-top:1.6rem;color:rgba(255,255,255,.82);line-height:1.75;max-width:500px;}
+.next .btn{margin-top:2.2rem;}
+
+/* Über uns */
+.coach{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,6rem);align-items:start;}
+.c-img{position:relative;aspect-ratio:3/4;background:var(--g2);}
+.c-img img{width:100%;height:100%;object-fit:cover;}
+.c-img .cap{position:absolute;left:0;bottom:0;background:var(--bk);color:var(--wh);padding:1rem 1.3rem;font-size:.68rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;}
+.c-role{margin-top:0;}
+.c-name{font-weight:900;text-transform:uppercase;font-size:clamp(2.6rem,6.5vw,5.6rem);line-height:.92;letter-spacing:-.02em;margin:1rem 0 2rem;}
+.c-bio{font-size:1rem;line-height:1.8;color:var(--g4);}
+.c-bio+.c-bio{margin-top:1.1rem;}
+.clubs{margin:2.2rem 0 2.4rem;border-top:1.5px solid var(--bk);}
+.clubs .cl-h{font-size:.66rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;padding:1rem 0 .6rem;color:var(--g3);}
+.clubs ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;}
+.clubs li{border:1.5px solid var(--bk);padding:.5rem .9rem;font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;}
+.team-head{margin:clamp(5rem,9vw,7rem) 0 2.2rem;}
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(.8rem,1.5vw,1.2rem);max-width:860px;}
+.tm{position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--bk);color:var(--wh);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(1.3rem,2.5vw,2rem);}
+.tm .tk{font-size:.64rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.6);}
+.tm img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s,transform .8s;}
+.tm:hover img{filter:grayscale(0);transform:scale(1.04);}
+.tm .ti{display:flex;flex-direction:column;gap:.6rem;}
+.tm .tn{font-weight:900;text-transform:uppercase;font-size:clamp(1.7rem,3.4vw,2.8rem);line-height:.95;}
+.tm .tr{font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.7);}
+
+/* Sponsoren */
+.sp-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--bk);border-left:1px solid var(--g2);}
+.sp{border-right:1px solid var(--g2);border-bottom:1px solid var(--g2);padding:clamp(1.8rem,3vw,2.6rem) 1.4rem;display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.3rem;background:var(--wh);transition:background .3s;}
+.sp:hover{background:var(--g1);}
+.sp .sl{height:90px;display:flex;align-items:center;justify-content:center;}
+.sp img{max-height:80px;max-width:170px;object-fit:contain;filter:grayscale(1);transition:filter .4s;}
+.sp:hover img{filter:grayscale(0);}
+.sp .sn{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;}
+.sp .sk{font-size:.66rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--g4);border-bottom:1px solid currentColor;padding-bottom:2px;}
+
+.sp-grid.one{grid-template-columns:1fr;}
+.sp-grid.one .sp{flex-direction:row;justify-content:space-between;text-align:left;padding:clamp(1.8rem,3.5vw,3rem) clamp(1.4rem,3vw,2.6rem);gap:2rem;}
+.sp-grid.one .sl{height:auto;flex:0 0 auto;}
+.sp-grid.one img{max-height:56px;max-width:220px;filter:none;}
+.sp-grid.one .sn{font-size:clamp(1.1rem,2vw,1.6rem);font-weight:800;letter-spacing:.02em;flex:1;}
+@media (max-width:600px){.sp-grid.one .sp{flex-direction:column;align-items:flex-start;gap:1.2rem;}}
+
+/* Kontakt */
+.k-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,6rem);}
+.k-img{aspect-ratio:1/1;background:var(--g2);margin:2.4rem 0 2rem;overflow:hidden;}
+.k-img img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;}
+.k-list{border-top:1.5px solid var(--bk);margin-top:2.4rem;}
+.k-item{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--g2);align-items:baseline;}
+.k-item small{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--g3);}
+.k-item a{font-weight:600;font-size:1rem;word-break:break-word;}
+.k-item a:hover{text-decoration:underline;text-underline-offset:4px;}
+.cf{background:var(--g1);padding:clamp(1.6rem,3.5vw,3rem);display:flex;flex-direction:column;gap:1.5rem;}
+.cf h3{font-weight:800;text-transform:uppercase;font-size:clamp(1.4rem,2.2vw,1.9rem);line-height:1.05;}
+.cf-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem;}
+.cf-g{display:flex;flex-direction:column;gap:.45rem;}
+.cf-g label{font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;}
+.cf-g input,.cf-g select,.cf-g textarea{width:100%;min-width:0;font-family:inherit;font-size:1rem;background:transparent;border:0;border-bottom:1.5px solid #bdbdb8;padding:.7rem 0;color:var(--bk);outline:none;border-radius:0;transition:border-color .25s;-webkit-appearance:none;appearance:none;}
+.cf-g select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230b0b0b' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") right center no-repeat;}
+.cf-g input:focus,.cf-g select:focus,.cf-g textarea:focus{border-color:var(--bk);}
+.cf-g textarea{min-height:120px;resize:vertical;}
+.cf-dob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+.cf-ok{display:flex;gap:.7rem;align-items:flex-start;font-size:.8rem;line-height:1.55;color:var(--g4);cursor:pointer;}
+.cf-ok input{width:18px;height:18px;margin-top:.15rem;accent-color:var(--bk);flex:none;}
+.cf-ok a{text-decoration:underline;color:var(--bk);}
+#cf-ok{display:none;font-weight:600;font-size:.9rem;}
+
+.ask{background:var(--bk);color:var(--wh);padding:clamp(2rem,4.5vw,3.6rem);height:100%;display:flex;flex-direction:column;justify-content:center;}
+.ask .eyebrow{color:rgba(255,255,255,.7);}
+.ask h3{font-weight:900;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4.4rem);line-height:.95;margin-top:1.1rem;}
+.ask-sub{margin-top:1.3rem;color:rgba(255,255,255,.75);line-height:1.7;max-width:440px;}
+.ask-btns{display:flex;flex-direction:column;gap:.8rem;margin-top:2.2rem;align-items:stretch;max-width:420px;}
+.ask-b{justify-content:space-between;padding:1.25rem 1.5rem;}
+.btn.wa{background:#25D366;border-color:#25D366;color:#fff;}
+.btn.wa:hover{background:#1ebe5a;border-color:#1ebe5a;color:#fff;}
+
+/* Footer */
+footer{background:var(--bk);color:var(--wh);padding:clamp(4rem,8vw,6rem) 0 2rem;}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid #2a2a2a;}
+.f-logo img{height:54px;width:auto;}
+.f-claim{margin-top:1.6rem;font-weight:800;text-transform:uppercase;font-size:1.2rem;line-height:1.2;}
+.f-col h4{font-size:.64rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#8a8a8a;margin-bottom:1.1rem;}
+.f-col a,.f-col p{display:block;font-size:.92rem;line-height:2;color:rgba(255,255,255,.85);}
+.f-col a:hover{color:var(--wh);text-decoration:underline;text-underline-offset:4px;}
+.f-bot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.6rem;font-size:.72rem;letter-spacing:.08em;color:#8a8a8a;}
+.f-bot a{color:#bdbdbd;margin-left:1.4rem;}
+.f-bot a:hover{color:var(--wh);}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);}
+.rv.on{opacity:1;transform:none;}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.hero-h1 span{opacity:0;transform:translateY(40px);animation:up 1s cubic-bezier(.2,.7,.2,1) forwards;}
+.hero-h1 span:nth-child(2){animation-delay:.12s}.hero-h1 span:nth-child(3){animation-delay:.24s}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rv,.hero-h1 span{opacity:1;transform:none;animation:none;transition:none}.ticker-track{animation:none}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1080px){
+  .l-row{grid-template-columns:3.5rem 1fr 1fr;}
+  .l-row .li{grid-column:2/-1;max-width:260px;}
+  .sp-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:900px){
+  #nav.solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff;}
+  .nav-ul{position:fixed;top:0;left:0;width:100vw;height:100vh;height:100dvh;z-index:100;background:var(--bk);flex-direction:column;justify-content:center;gap:2rem;transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.7,.2,1);}
+  .nav-ul.open{transform:none;}
+  .nav-ul a,#nav.solid .nav-ul a:not(.btn){color:var(--wh);font-size:1.05rem;}
+  .nav-ul .btn,#nav:not(.solid) .nav-ul .btn{background:var(--wh);color:var(--bk);border-color:var(--wh);}
+  .hbg{display:block;z-index:101;}
+  .hbg.open span{background:var(--wh)!important;}
+  .hero-grid>div{max-width:none;}
+  .hero-img{width:100%;bottom:auto;height:68%;}
+  .hero-img::after{background:linear-gradient(0deg,var(--bk) 0%,rgba(11,11,11,.35) 45%,rgba(11,11,11,.1) 100%);}
+  .hero-img img{object-position:50% 22%;}
+  .scroll-hint{display:none;}
+  .stat{padding:1.6rem .9rem;}
+  .stat-n{font-size:clamp(1.9rem,8vw,2.6rem);}
+  .stat-l{font-size:.58rem;letter-spacing:.14em;}
+  .intro-grid,.coach,.k-grid{grid-template-columns:1fr;}
+  .pillars{grid-template-columns:repeat(2,1fr);}
+  .t-grid{grid-template-columns:1fr;}
+  .f-top{grid-template-columns:1fr;}
+  .c-img{max-width:520px;}
+}
+@media (max-width:600px){
+  #nav .logo img{height:26px;}
+  .pillars{grid-template-columns:1fr;}
+  .pillar,.p-cta{aspect-ratio:4/3;}
+  .l-row{grid-template-columns:1fr;gap:1rem;}
+  .l-row .li{grid-column:auto;max-width:none;aspect-ratio:4/3;}
+  .l-row .li img{object-position:50% 35%;}
+  .cf-row{grid-template-columns:1fr;}
+  .team{grid-template-columns:1fr 1fr;}
+  .tm{aspect-ratio:auto;min-height:190px;gap:2rem;}
+  .sp-grid{grid-template-columns:1fr 1fr;}
+  .k-item{grid-template-columns:1fr;gap:.2rem;}
+  .next::before{font-size:22vw;}
+  .f-bot a{margin:0 1.2rem 0 0;}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#hero" class="logo" aria-label="Kick with Can Academy">
+      <img class="lw" src="kwc-logo-weiss.png" alt="Kick with Can Academy">
+      <img class="lb" src="kwc-logo-schwarz.png" alt="Kick with Can Academy">
+    </a>
+    <ul class="nav-ul" id="navUl">
+      <li><a href="#intro">Academy</a></li>
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#camp">Camp</a></li>
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#sponsoren">Partner</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+      <li><a href="tel:+4915567798306" class="btn">Training anfragen</a></li>
+    </ul>
+    <button class="hbg" id="hbg" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-img"><img src="img/hero-can.jpg" alt="Can Karakus beim Training mit Kindern" fetchpriority="high"></div>
+  <div class="hero-in">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow hero-eye">Fußball Academy · Wörrstadt · Rheinland-Pfalz</p>
+        <h1 class="hero-h1">
+          <span>Dein Spiel.</span>
+          <span>Dein Fokus.</span>
+          <span><b class="bar">Dein Erfolg.</b></span>
+        </h1>
+        <p class="hero-sub">Mit Spaß, Motivation und individuellem Training fördern wir Technik, Teamgeist und Selbstvertrauen junger Fußballer.</p>
+        <div class="hero-btns">
+          <a href="tel:+4915567798306" class="btn inv">Jetzt starten <span class="ar">→</span></a>
+          <a href="#leistungen" class="btn inv-ghost">Leistungen entdecken</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Privattraining</span><span>Vereinstraining</span><span>Leistungsdiagnostik</span><span>Spielanalyse</span><span>Förderpläne</span><span>Camps</span>
+    <span>Privattraining</span><span>Vereinstraining</span><span>Leistungsdiagnostik</span><span>Spielanalyse</span><span>Förderpläne</span><span>Camps</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat rv"><div class="stat-n">100+</div><div class="stat-l">Trainierte Spieler</div></div>
+  <div class="stat rv d1"><div class="stat-n">5+</div><div class="stat-l">Jahre Erfahrung</div></div>
+  <div class="stat rv d2"><div class="stat-n">1</div><div class="stat-l">Ziel: Dein Erfolg</div></div>
+</div>
+
+<!-- INTRO -->
+<section id="intro" class="sec">
+  <div class="wrap">
+    <div class="intro-grid">
+      <div class="rv">
+        <p class="eyebrow">Wer wir sind</p>
+        <h2 class="h2">Stärker im Kopf.<br><span class="out">Schneller im Spiel.</span></h2>
+        <div style="margin-top:2.2rem">
+          <p class="lead">Wir fördern junge Fußballer darin, ihre technischen Fähigkeiten und ihr Spielverständnis gezielt zu verbessern.</p>
+          <p class="lead">Durch modernes Leistungstraining entwickeln sie mehr Schnelligkeit, Präzision und Kontrolle – für starke Leistungen im Training und im Wettkampf.</p>
+          <p class="lead">Unsere Einheiten kombinieren Technik-, Koordinations- und Athletikübungen mit realistischen Spielsituationen. So lernen die Spieler, unter Druck sauber zu agieren, bessere Entscheidungen zu treffen und ihr Spiel konstant auf ein höheres Niveau zu bringen.</p>
+        </div>
+        <a href="tel:+4915567798306" class="btn">Jetzt anrufen <span class="ar">→</span></a>
+      </div>
+      <div class="focus-list rv d2">
+        <div class="focus"><span class="n">01</span><div><strong>Leistungstraining im Fußball</strong><p>Mehr Power. Mehr Fokus. Mehr Spielkontrolle – individuell auf jeden Spieler abgestimmt.</p></div></div>
+        <div class="focus"><span class="n">02</span><div><strong>Privattraining & Vereinsarbeit</strong><p>1:1-Einheiten und Mannschaftstraining – ergänzend oder als eigenständige Einheit buchbar.</p></div></div>
+        <div class="focus"><span class="n">03</span><div><strong>Leistungsdiagnostik & Analyse</strong><p>Messbare Tests, Videoanalyse und klares Feedback für nachhaltige Entwicklung.</p></div></div>
+        <div class="focus"><span class="n">04</span><div><strong>Förderpläne & Langzeitbegleitung</strong><p>Individuelle Trainingspläne mit regelmäßiger Fortschrittskontrolle.</p></div></div>
+      </div>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar rv"><span class="pn">01</span><img src="img/technik.jpg" alt="Technik & Präzision" loading="lazy"><div class="pb"><p class="pt">Technik & Präzision</p><p class="pd">Bessere Ballkontrolle, saubere Bewegungen</p></div></div>
+      <div class="pillar rv d1"><span class="pn">02</span><img src="img/schnelligkeit.jpg" alt="Schnelligkeit & Explosivität" loading="lazy"><div class="pb"><p class="pt">Schnelligkeit & Explosivität</p><p class="pd">Reaktionsstark auf jedem Meter</p></div></div>
+      <div class="pillar rv d2"><span class="pn">03</span><img src="img/fokus.jpg" alt="Mentale Stärke & Fokus" loading="lazy"><div class="pb"><p class="pt">Mentale Stärke & Fokus</p><p class="pd">Konzentriert bleiben – in jeder Spielsituation</p></div></div>
+      <div class="pillar rv"><span class="pn">04</span><img src="img/team.jpg" alt="Teamleistung & Kommunikation" loading="lazy"><div class="pb"><p class="pt">Teamleistung & Kommunikation</p><p class="pd">Besser zusammenspielen, stärker auftreten</p></div></div>
+      <div class="pillar rv d1"><span class="pn">05</span><img src="img/ausdauer.jpg" alt="Ausdauer & Belastbarkeit" loading="lazy"><div class="pb"><p class="pt">Ausdauer & Belastbarkeit</p><p class="pd">Mehr Energie für Training und Spiel</p></div></div>
+      <div class="p-cta rv d2">
+        <p class="eyebrow" style="color:rgba(255,255,255,.7)">Dein nächster Schritt</p>
+        <p class="big">Bereit, dein Spiel auf das nächste Level zu bringen?</p>
+        <div class="btns">
+          <a href="tel:+4915567798306" class="btn inv">Jetzt anrufen <span class="ar">→</span></a>
+          <a href="#kontakt" class="btn inv-ghost">Kontakt aufnehmen</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section id="leistungen" class="sec dark">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><p class="eyebrow">Was wir anbieten</p><h2 class="h2">Unsere<br><span class="out">Leistungen</span></h2></div>
+    </div>
+    <div class="l-list">
+      <div class="l-row rv">
+        <span class="ln">01</span>
+        <div class="lt"><small>Individuell</small><h3>Privat&shy;training</h3></div>
+        <ul><li>Individuelles 1:1- oder Kleingruppentraining</li><li>Persönlich abgestimmte Einheiten</li><li>Technik-, Taktik- und Athletikschulung</li><li>Intensive Betreuung & direktes Feedback</li><li>Ideal für ambitionierte Spieler</li></ul>
+        <div class="li"><img src="img/privattraining.jpg" alt="Privattraining" loading="lazy"></div>
+      </div>
+      <div class="l-row rv">
+        <span class="ln">02</span>
+        <div class="lt"><small>Teamfokus</small><h3>Vereins&shy;training</h3></div>
+        <ul><li>Professionelle Unterstützung für Mannschaften</li><li>Ergänzendes Training für Jugendteams</li><li>Fokus auf Technik, Spielverständnis & Taktik</li><li>Enge Zusammenarbeit mit Trainern & Vereinen</li><li>Als regelmäßige Einheit oder Workshop buchbar</li></ul>
+        <div class="li"><img src="img/vereinstraining.jpg" alt="Vereinstraining" loading="lazy"></div>
+      </div>
+      <div class="l-row rv">
+        <span class="ln">03</span>
+        <div class="lt"><small>Analyse</small><h3>Leistungs&shy;diagnostik</h3></div>
+        <ul><li>Professionelle, messbare Leistungstests</li><li>Schnelligkeits-, Kraft- & Ausdauermessung</li><li>Detaillierte Auswertung & Vergleichswerte</li><li>Grundlage für individuelle Trainingsplanung</li></ul>
+        <div class="li"><img src="img/leistungsdiagnostik.jpg" alt="Leistungsdiagnostik" loading="lazy"></div>
+      </div>
+      <div class="l-row rv">
+        <span class="ln">04</span>
+        <div class="lt"><small>Video & Taktik</small><h3>Spiel&shy;analyse</h3></div>
+        <ul><li>Analyse von Spielen & Trainingseinheiten (Video)</li><li>Bewertung von Technik, Positionierung & Entscheidungen</li><li>Klares, individuelles Feedback</li><li>Handlungsempfehlungen zur Leistungsverbesserung</li></ul>
+        <div class="li"><img src="img/spielanalyse.jpg" alt="Spielanalyse" loading="lazy"></div>
+      </div>
+      <div class="l-row rv">
+        <span class="ln">05</span>
+        <div class="lt"><small>Langfristig</small><h3>Förder&shy;pläne</h3></div>
+        <ul><li>Langfristige Entwicklungsplanung</li><li>Individuelle Trainingspläne nach Ziel & Niveau</li><li>Fokus auf Technik, Athletik & Stabilität</li><li>Regelmäßige Fortschrittskontrolle</li><li>Ideal in Kombination mit Privattraining</li></ul>
+        <div class="li"><img src="img/foerderplaene.jpg" alt="Förderpläne" loading="lazy"></div>
+      </div>
+      <div class="l-row camp rv">
+        <span class="ln">06</span>
+        <div class="lt"><small>Camps</small><h3>Camps</h3></div>
+        <p class="camp-p">Wir bieten regelmäßig Fußballcamps für alle Altersklassen an – mit Spaß, Teamgeist und individuellem Training in einer motivierenden Atmosphäre.</p>
+        <div class="li"><small style="font-size:.6rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#006634">KWC × VfL 1920 Gundersheim</small><strong>Fußballcamp 2027<br>22.–25.03.2027</strong><a href="#camp" class="btn">Zum Camp</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CAMP 2027 · Kooperation VfL 1920 Gundersheim -->
+<section id="camp" class="sec camp">
+<style>
+.camp{--gr:#006634;}
+.camp-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1rem,2vw,1.5rem);align-items:stretch;}
+.camp-card{background:var(--gr);color:var(--wh);padding:clamp(1.8rem,4vw,3.4rem);display:flex;flex-direction:column;position:relative;overflow:hidden;}
+.camp-card::after{content:"";position:absolute;right:-18%;bottom:-22%;width:70%;aspect-ratio:1;border:1px solid rgba(255,255,255,.14);border-radius:50%;box-shadow:0 0 0 60px rgba(255,255,255,.03);pointer-events:none;}
+.camp-logos{display:flex;align-items:center;gap:1.1rem;position:relative;z-index:1;}
+.camp-logos .kwc{height:clamp(28px,3vw,40px);width:auto;}
+.camp-logos .x{font-weight:300;font-size:1.3rem;opacity:.8;}
+.camp-logos .vfl{width:clamp(56px,5.5vw,76px);height:auto;}
+.camp-card .eyebrow{margin-top:clamp(2.2rem,5vw,3.6rem);color:rgba(255,255,255,.8);position:relative;z-index:1;}
+.camp-h{font-weight:900;text-transform:uppercase;font-size:clamp(2.6rem,5.6vw,5rem);line-height:.92;letter-spacing:-.01em;margin-top:1rem;position:relative;z-index:1;}
+.camp-h .out{-webkit-text-stroke:1.5px var(--wh);color:transparent;}
+.camp-facts{margin-top:auto;padding-top:clamp(2rem,4vw,3rem);position:relative;z-index:1;}
+.camp-facts div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;align-items:baseline;padding:1rem 0;border-top:1px solid rgba(255,255,255,.25);}
+.camp-facts small{font-size:.62rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.65);}
+.camp-facts b{font-weight:700;font-size:clamp(1rem,1.5vw,1.2rem);text-transform:uppercase;}
+.camp-facts a{border-bottom:1px solid rgba(255,255,255,.5);}
+.camp-info{border:1.5px solid var(--bk);padding:clamp(1.8rem,4vw,3.4rem);display:flex;flex-direction:column;}
+.camp-list{list-style:none;margin-top:1.4rem;border-top:1.5px solid var(--bk);}
+.camp-list li{display:grid;grid-template-columns:2.6rem 1fr;align-items:center;padding:.95rem 0;border-bottom:1px solid var(--g2);font-weight:700;text-transform:uppercase;font-size:.9rem;letter-spacing:.03em;}
+.camp-list li::before{content:"";width:9px;height:9px;background:var(--gr);transform:rotate(45deg);}
+.camp-note{margin-top:1.2rem;font-size:.92rem;color:var(--g4);}
+.camp-note b{color:var(--gr);font-weight:700;}
+.camp-price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:auto;padding-top:2rem;}
+.camp-price div{padding-top:1.2rem;border-top:1.5px solid var(--bk);}
+.camp-price div+div{padding-left:1.4rem;border-left:1px solid var(--g2);}
+.camp-price b{display:block;font-weight:900;font-size:clamp(2.4rem,4.4vw,3.8rem);line-height:1;letter-spacing:-.02em;}
+.camp-price small{display:block;margin-top:.5rem;font-size:.62rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--g4);}
+.camp-early{display:inline-flex;align-items:center;gap:.7rem;margin-top:1.4rem;border:1.5px solid var(--gr);color:var(--gr);padding:.6rem .9rem;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;align-self:flex-start;}
+.camp-early b{background:var(--gr);color:var(--wh);padding:.15rem .45rem;white-space:nowrap;}
+.camp-btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;}
+.camp .btn.gr{background:var(--gr);border-color:var(--gr);}
+.camp .btn.gr:hover{background:var(--wh);color:var(--gr);}
+@media (max-width:900px){.camp-grid{grid-template-columns:1fr;}.camp-facts{margin-top:0;}}
+@media (max-width:600px){.camp-facts div{grid-template-columns:6rem 1fr;}.camp-price div+div{padding-left:1rem;}}
+</style>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><p class="eyebrow">Camps</p><h2 class="h2">Nächstes<br><span class="out">Camp</span></h2></div>
+      <p class="lead">Wir bieten regelmäßig Fußballcamps für alle Altersklassen an – mit Spaß, Teamgeist und individuellem Training in einer motivierenden Atmosphäre.</p>
+    </div>
+    <div class="camp-grid">
+      <div class="camp-card rv">
+        <div class="camp-logos">
+          <img class="kwc" src="kwc-logo-weiss.png" alt="Kick with Can Academy">
+          <span class="x">×</span>
+          <img class="vfl" src="img/vfl-gundersheim.png" alt="VfL 1920 Gundersheim e. V.">
+        </div>
+        <p class="eyebrow">Kooperation mit dem VfL 1920 Gundersheim</p>
+        <h3 class="camp-h">Fußball&shy;camp<br><span class="out">2027</span></h3>
+        <div class="camp-facts">
+          <div><small>Datum</small><b>22.–25.03.2027</b></div>
+          <div><small>Uhrzeit</small><b>10–15 Uhr</b></div>
+          <div><small>Jahrgänge</small><b>2012–2021</b></div>
+          <div><small>Ort</small><b><a href="https://www.google.com/maps/search/?api=1&query=Neuweg+67598+Gundersheim" target="_blank" rel="noopener">Neuweg, 67598 Gundersheim</a></b></div>
+        </div>
+      </div>
+      <div class="camp-info rv d1">
+        <p class="eyebrow">Das erwartet euch</p>
+        <ul class="camp-list">
+          <li>Professionelles Training</li><li>Trainingskit & Campausstattung</li><li>Mittagessen, Snacks & Getränke</li>
+          <li>Persönliche Urkunden</li><li>Auszeichnungen</li><li>Abschlussturnier</li>
+        </ul>
+        <p class="camp-note"><b>Kostenlose Frühbetreuung ab 9 Uhr.</b></p>
+        <div class="camp-price">
+          <div><b>150 €</b><small>Mitglieder VfL Gundersheim</small></div>
+          <div><b>170 €</b><small>Nichtmitglieder</small></div>
+        </div>
+        <span class="camp-early"><b>−10 €</b>Frühbucher bis 31.12.2026</span>
+        <div class="camp-btns"><a href="tel:+4915567798306" class="btn gr">Jetzt anmelden <span class="ar">→</span></a><a href="https://wa.me/4915567798306?text=Hallo%20Can%2C%20ich%20m%C3%B6chte%20mein%20Kind%20f%C3%BCr%20das%20Fu%C3%9Fballcamp%202027%20in%20Gundersheim%20anmelden." target="_blank" rel="noopener" class="btn ghost">Per WhatsApp anmelden</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="sec">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><p class="eyebrow">Stimmen aus der Academy</p><h2 class="h2">Erfolgs&shy;<span class="out">geschichten</span></h2></div>
+    </div>
+    <div class="t-grid">
+      <div class="t-card rv"><div><div class="t-q">“</div><p class="t-txt">Durch das Leistungstraining habe ich endlich gelernt, im Spiel ruhig zu bleiben und mein Bestes zu zeigen.</p></div><span class="t-author">Kerem S. · U15-Spieler</span></div>
+      <div class="t-card feat rv d1"><div><div class="t-q">“</div><p class="t-txt">Unser Sohn Leonardo ist bei der Kick with Can Academy und wir sind begeistert! Er macht von Mal zu Mal große Fortschritte und hat dabei richtig viel Spaß. Can geht super auf die Kinder ein, erkennt sowohl Stärken als auch Schwächen und fördert sie genau richtig. Besonders schön ist zu sehen, wie Leos Selbstbewusstsein immer weiter wächst. Absolute Empfehlung!</p></div><span class="t-author">Giovanni G. · Vater eines Jugendspielers</span></div>
+      <div class="t-card rv d2"><div><div class="t-q">“</div><p class="t-txt">Drei Spieler aus meiner U11-Mannschaft trainieren regelmäßig bei der kickwithcan Fußballschule – und alle drei machen deutlich spürbare Fortschritte. Dieses Training ist absolut zu empfehlen!</p></div><span class="t-author">Trainer Konstantin S. · U11-Coach · TSV Mommenheim</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- NÄCHSTER SCHRITT -->
+<section id="erfolge" class="next">
+  <div class="wrap">
+    <div class="box rv">
+      <p class="eyebrow">Gemeinsam wachsen</p>
+      <h2 class="h2">Bereit für den nächsten <b class="bar">Schritt?</b></h2>
+      <p>Egal ob Einsteiger oder ambitionierter Nachwuchsspieler – bei Kick with Can bekommst du das Training, das zu dir passt. Wir begleiten dich auf deinem Weg, Schritt für Schritt.</p>
+      <a href="tel:+4915567798306" class="btn inv">Heute starten <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ÜBER UNS -->
+<section id="ueber-uns" class="sec">
+  <div class="wrap">
+    <div class="coach">
+      <div class="c-img rv">
+        <img src="img/can-karakus.jpg" alt="Can Karakus" loading="lazy">
+        <span class="cap">Gründer & Cheftrainer</span>
+      </div>
+      <div class="rv d2">
+        <p class="eyebrow c-role">Über uns</p>
+        <h2 class="c-name">Can<br>Karakus</h2>
+        <p class="c-bio">Mein Name ist Can Karakus. Ich war professioneller Fußballspieler und habe über viele Jahre im Jugend- und Herrenfußball Erfahrungen gesammelt – unter anderem beim SV Wehen Wiesbaden, Wormatia Worms und SV Gonsenheim, bevor es mich in die 1. Türkische Liga führte. Nach meiner Zeit im Ausland spielte ich für Kickers Offenbach.</p>
+        <p class="c-bio">Fußball ist für mich weit mehr als nur ein Sport – es ist meine Leidenschaft und hat mich zu dem Menschen gemacht, der ich heute bin. Aus dieser Begeisterung heraus habe ich die Kick with Can Academy gegründet. Mein Ziel ist es, junge Fußballerinnen und Fußballer dabei zu unterstützen, ihr volles Potenzial zu entfalten – technisch, körperlich und charakterlich.</p>
+        <p class="c-bio">In unserer Academy geht es nicht nur um perfekte Technik, sondern auch um Teamgeist, Fairness, Mentalität und Respekt – Werte, die auf und neben dem Platz zählen.</p>
+        <div class="clubs">
+          <p class="cl-h">Stationen</p>
+          <ul><li>SV Wehen Wiesbaden</li><li>Wormatia Worms</li><li>SV Gonsenheim</li><li>1. Türkische Liga</li><li>Kickers Offenbach</li></ul>
+        </div>
+        <a href="tel:+4915567798306" class="btn">Training buchen <span class="ar">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPONSOREN -->
+<section id="sponsoren" class="sec grey">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><p class="eyebrow">Unsere Partner</p><h2 class="h2">Sponsoren &<br><span class="out">Partner</span></h2></div>
+      <p class="lead">Starke Partner, die unsere Vision teilen und die Entwicklung junger Fußballer unterstützen.</p>
+    </div>
+    <div class="sp-grid one rv">
+      <a class="sp" href="https://vertretung.allianz.de/agentur.wesner-selbisu/" target="_blank" rel="noopener"><span class="sl"><img src="img/allianz.png" alt="Allianz"></span><span class="sn">Allianz Wesner & Selbisu OHG</span><span class="sk">allianz.de</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="sec">
+  <div class="wrap">
+    <div class="k-grid">
+      <div class="rv">
+        <p class="eyebrow">Schreib uns</p>
+        <h2 class="h2">Kontakt</h2>
+        <div class="k-list">
+          <div class="k-item"><small>Standort</small><a href="https://www.google.com/maps/place/55286+W%C3%B6rrstadt" target="_blank" rel="noopener">55286 Wörrstadt</a></div>
+          <div class="k-item"><small>Telefon / WhatsApp</small><a href="tel:+4915567798306">0155 67798306</a></div>
+          <div class="k-item"><small>E-Mail</small><a href="mailto:kickwithcan.academy@gmail.com">kickwithcan.academy@gmail.com</a></div>
+          <div class="k-item"><small>Instagram</small><a href="https://www.instagram.com/kickwithcan" target="_blank" rel="noopener">@kickwithcan</a></div>
+          <div class="k-item"><small>Web</small><a href="https://kickwithcan.de">kickwithcan.de</a></div>
+        </div>
+      </div>
+      <div class="rv d2">
+        <div class="ask">
+          <p class="eyebrow">Training anfragen</p>
+          <h3>Jetzt anfragen.</h3>
+          <p class="ask-sub">Per Anruf oder WhatsApp – schreib uns kurz, worum es geht, und wir melden uns schnell bei dir.</p>
+          <div class="ask-btns">
+            <a href="https://wa.me/4915567798306?text=Hallo%20Can%2C%20ich%20interessiere%20mich%20f%C3%BCr%20ein%20Training%20bei%20der%20KICKWITHCAN%20Academy." target="_blank" rel="noopener" class="btn ask-b wa">WhatsApp schreiben <span class="ar">→</span></a>
+            <a href="tel:+4915567798306" class="btn inv-ghost ask-b">Anrufen · 0155 67798306</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a href="#hero" class="f-logo"><img src="kwc-logo-weiss.png" alt="Kick with Can Academy"></a>
+        <p class="f-claim">Dein Spiel. Dein Fokus.<br>Dein Erfolg.</p>
+      </div>
+      <div class="f-col">
+        <h4>Kontakt</h4>
+        <a href="tel:+4915567798306">0155 67798306</a>
+        <a href="mailto:kickwithcan.academy@gmail.com">kickwithcan.academy@gmail.com</a>
+        <a href="https://www.instagram.com/kickwithcan" target="_blank" rel="noopener">@kickwithcan</a>
+        <p>55286 Wörrstadt</p>
+      </div>
+      <div class="f-col">
+        <h4>Academy</h4>
+        <a href="#intro">Wer wir sind</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#camp">Camp 2027</a>
+        <a href="#ueber-uns">Über uns</a>
+        <a href="#sponsoren">Partner</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="yr">2026</span> KICKWITHCAN Academy</span>
+      <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutzerklärung</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+const setNav=()=>nav.classList.toggle('solid',window.scrollY>60);
+setNav();window.addEventListener('scroll',setNav,{passive:true});
+const hbg=document.getElementById('hbg'),navUl=document.getElementById('navUl');
+hbg.addEventListener('click',()=>{hbg.classList.toggle('open');navUl.classList.toggle('open');});
+navUl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{hbg.classList.remove('open');navUl.classList.remove('open');}));
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');ro.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
